@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Your Name</h1>
+            <h2>Web Developer</h2>
+            <p>
+                I am a passionate student and aspiring web developer.
+                I love creating beautiful and user-friendly websites.
+            </p>
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="resume.pdf" class="btn secondary" download>Download CV</a>
+        </div>
+
+        <div class="home-image">
+            <img src="images/profile.jpg" alt="My Profile">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <h3>Student | Web Developer</h3>
+            <p>
+                I am a dedicated student interested in technology and
+                web development. I enjoy learning new programming
+                languages and developing creative projects.
+                My goal is to become a successful software developer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML</h3>
+                <div class="progress"><div style="width:90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <div class="progress"><div style="width:85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <div class="progress"><div style="width:75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <h3>Python</h3>
+                <div class="progress"><div style="width:70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="project-container">
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>A responsive website to showcase my profile and skills.</p>
+                <a href="#home">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Calculator</h3>
+                <p>A simple calculator application using HTML, CSS and JavaScript.</p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>To-Do List</h3>
+                <p>A task management application to organize daily activities.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" role="status"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2026 Your Name | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+3. CSS code – style.css
+
+css
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #081b29;
+    color: white;
+}
+
+header {
+    background: #05131e;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: #00eeff;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00eeff;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h3 {
+    font-size: 25px;
+}
+
+.home-content h1 {
+    font-size: 50px;
+    color: #00eeff;
+}
+
+.home-content h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.home-image img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00eeff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00eeff;
+    color: #081b29;
+    text-decoration: none;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.secondary {
+    background: transparent;
+    color: #00eeff;
+    border: 1px solid #00eeff;
+}
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #00eeff;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+}
+
+.skills-container {
+    max-width: 700px;
+    margin: auto;
+    text-align: left;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.progress {
+    background: #243b4a;
+    height: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    background: #00eeff;
+    border-radius: 10px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #112e42;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px #00eeff;
+}
+
+.project-card h3 {
+    color: #00eeff;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-card a {
+    color: #00eeff;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    background: #112e42;
+    border: 1px solid #00eeff;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+footer {
+    background: #05131e;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background: #05131e;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-image img {
+        width: 200px;
+        height: 200px;
+    }
+}
+4. JavaScript code – script.js
+
+javascript
+
+// Mobile navigation
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+// Close menu after clicking a navigation link
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+    });
+});
+
+// Contact form
+const contactForm = document.getElementById("contactForm");
+const formStatus = document.getElementById("formStatus");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !email || !message) {
+        formStatus.textContent = "Please fill in all fields.";
+        return;
+    }
+
+    const subject = encodeURIComponent("Portfolio Contact");
+    const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
+    );
+
+    formStatus.textContent = "Opening your email application...";
+
+    window.location.href =
+        `mailto:your-email@example.com?subject=${subject}&body=${body}`;
+});
